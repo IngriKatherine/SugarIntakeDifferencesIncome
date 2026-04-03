@@ -1,0 +1,134 @@
+\documentclass[11pt,aspectratio=169]{beamer}
+\usetheme{metropolis} % https://github.com/matze/mtheme
+
+% ---------- Encoding / micro-typography ----------
+\usepackage[tracking=alltext,letterspace=-15]{microtype}
+\SetExtraKerning
+  [ name = english-default, context = english, unit = space ]
+  { encoding = {OT1,T1,LY1} }
+  { f = {,1000}, r = {,1000} }
+
+% ---------- Math & symbols ----------
+\usepackage{mathtools}
+\usepackage{amssymb,amsfonts}
+\usepackage{bm}
+\usepackage{bbm}
+\usepackage{cancel}
+\usepackage{pifont}
+
+% ---------- Graphics / colors / tables ----------
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{colortbl}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{threeparttable}
+
+% ---------- Drawing / boxes / highlighting ----------
+\usepackage{tikz}
+\usepackage[most]{tcolorbox}
+\usepackage[normalem]{ulem}
+\usepackage{soul}
+
+% ---------- Animation ----------
+\usepackage{animate}
+
+% ---------- Bibliography ----------
+\usepackage{natbib}
+\bibliographystyle{ims} % ensure ims.bst is present if you actually run BibTeX
+
+% ---------- Colors ----------
+\definecolor{dustypink}{RGB}{194,132,132}
+\definecolor{navyblue}{RGB}{0,40,100}
+\definecolor{lightblue}{RGB}{173,216,230}
+\definecolor{maincolor}{rgb}{0.059,0.298,0.459}
+\definecolor{highlightcolor}{HTML}{C70039}
+\definecolor{burgundy}{rgb}{0.5,0.0,0.13}
+\definecolor{arsenic}{rgb}{0.23,0.27,0.29}
+\definecolor{darkorange}{rgb}{1.0,0.55,0.0}
+\definecolor{mblue}{rgb}{0.0,0.4470,0.7410}
+\definecolor{forest_Periwinkle}{rgb}{0.3333,0.4588,0.1843}
+\definecolor{bubbles}{rgb}{0.91,1.0,1.0}
+\definecolor{boldblue}{rgb}{0.2,0.2,0.6}
+\definecolor{boldcolor}{rgb}{0.5,0.0,1.0}
+\definecolor{minorbold}{rgb}{0.0,0.5,1.0}
+\definecolor{boldPeriwinkle}{rgb}{0.0,0.5,0.0}
+\definecolor{boldred}{rgb}{0.5,0.0,0.0}
+
+% ---------- Beamer look-and-feel ----------
+\setbeamercolor{block body}{bg=dustypink!30!white}
+\setbeamercolor{block title}{bg=dustypink!60!black,fg=white}
+\setbeamercolor{frametitle}{fg=white,bg=navyblue}
+\setbeamertemplate{frametitle}{%
+  \nointerlineskip%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=3ex,dp=1.5ex,leftskip=0.7cm]{frametitle}
+    \insertframetitle
+  \end{beamercolorbox}%
+}
+\setbeamercolor{structure}{fg=navyblue}
+\setbeamercolor{progress bar}{fg=navyblue,bg=navyblue!20}
+\setbeamercolor{title separator}{fg=dustypink}
+\setbeamercolor{title}{fg=navyblue}
+\setbeamercolor{subtitle}{fg=navyblue}
+\setbeamercolor{background canvas}{bg=white}
+\setbeamertemplate{footline}{}
+\addtobeamertemplate{title page}{\vspace*{-0.5\baselineskip}}{}
+
+% ---------- Theorems (define before styling hook) ----------
+\newtheorem{prop}{Proposition}
+
+% ---------- Proposition styling ----------
+\usepackage{etoolbox}
+\definecolor{darkdustypink}{RGB}{150,80,80}
+\definecolor{lightdustypink}{RGB}{250,225,225}
+\AtBeginEnvironment{prop}{%
+  \setbeamercolor{block title}{bg=darkdustypink,fg=white}%
+  \setbeamercolor{block body}{bg=lightdustypink,fg=black}%
+}
+
+% ---------- Convenience ----------
+\newcolumntype{B}{>{\columncolor{bubbles}}c}
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{itemize subitem}{\tiny\raise1.5pt\hbox{\donotcoloroutermaths$\color{maincolor}\blacktriangleright$}}
+\setbeamertemplate{itemize subsubitem}{\scriptsize\raise1.5pt\hbox{\donotcoloroutermaths$\color{maincolor}\bullet$}}
+\newcommand{\xmark}{\ding{55}}
+\newcommand{\cmark}{\ding{51}}
+
+% ---------- Tiny TikZ +/- ----------
+\newcommand{\Plus}{\mathord{\begin{tikzpicture}[baseline=0ex,line width=1,scale=0.13]
+  \draw (1,0) -- (1,2); \draw (0,1) -- (2,1);\end{tikzpicture}}}
+\newcommand{\Minus}{\mathord{\begin{tikzpicture}[baseline=0ex,line width=1,scale=0.13]
+  \draw (0,1) -- (2,1);\end{tikzpicture}}}
+
+% ---------- Coloured table helpers ----------
+\newcommand{\noch}{\cellcolor{arsenic}{\color{white}{0}}}
+\newcommand{\gup}{\cellcolor{forest_Periwinkle}{\color{white}{+}}}
+\newcommand{\gdown}{\cellcolor{burgundy}{\color{white}{-}}}
+\newcommand{\idk}{\cellcolor{mblue}{\color{white}{?}}}
+
+% ---------- Emphasis helpers ----------
+\newcommand{\cemph}[1]{\color{boldcolor}#1\color{black}}
+\newcommand{\chemph}[1]{\color{highlightcolor}#1\color{black}}
+
+% Margins
+\setbeamersize{text margin left=2em, text margin right=2em}
+\addtolength{\leftmargini}{2em} 
+
+% ---------- Proof symbol ----------
+\renewcommand{\qedsymbol}{\textcolor{black}{\ensuremath{\square}}}
+
+% ---------- Shortcuts ----------
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\B}{\mathcal{B}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\newcommand{\pbf}{$^{\mathbf +}$}
+\newcommand{\bit}[1]{\begin{itemize}\setlength\itemsep{#1}}
+\newcommand{\eit}{\end{itemize}}
+
+% Transition title helper
+\newcommand{\transitiontitle}[1]{%
+  \frame[noframenumbering,c]{\frametitle{} \centering \LARGE \textbf{\color{maincolor} #1}}%
+}

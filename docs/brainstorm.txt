@@ -1,0 +1,120 @@
+The COVID-19 pandemic and subsequent geopolitical conflicts have profoundly affected populations worldwide, influencing multiple aspects of daily life—including dietary habits. Research indicates that these crises led to notable changes in food consumption patterns. For example, (Pandey, Mohan, Kumar, Gangadevi, & Kurien, 2023) found that in India, individuals shifted toward diets with more fruits, vegetables, and home-cooked meals. Similarly, the (University, 2023) reported that Americans spent more time cooking at home during the pandemic, which generally promoted healthier eating habits.
+
+However, these global shocks also exacerbated inequalities in access to nutritious food. The price of healthy food increased more sharply than that of ultra-processed and high-sugar foods (Lewis et al., 2023). Supply chain disruptions—particularly those linked to the reduction of cereal exports from Ukraine following the Russian invasion—further limited access to affordable, nutrient-rich foods. As a result, many individuals have turned to more accessible but less nutritious food options.
+
+In 2024, 14.5 million people in the U.S. (4.3%) were unable to afford a healthy diet (World Bank Food Prices for Nutrition DataHub, (World Bank Group, 2024)). (Lewis et al., 2023) found that the price of healthy foods increased more rapidly than that of unhealthy alternatives during the pandemic. Consistent with this, the (Cleveland Clinic National Survey, 2023) reported that 46% of Americans view the high cost of healthy food as the primary obstacle to maintaining a healthier diet. Similarly, research from the University of Warwick study by (Pancrazi, Van Rens, & Vukotić, 2022) indicates that Americans have increasingly substituted expensive, nutrient-rich foods with cheaper, sugary, and ultra-processed options.
+
+Motivation
+• Access to nutritious food has worsened in recent years.
+• In 2024, 14.5M Americans (4.3%) could not afford a healthy diet (World Bank, The State of Food Security and Nutrition in the World 2024).
+• Prices of healthy foods have risen faster than unhealthy alternatives (Lewis et al., 2023), widening the affordability gap.
+• Nearly half of Americans (46%) cite cost as the main barrier to eating healthier (Cleveland Clinic National Survey, 2023).
+• Low-income households are disproportionately affected, often forced to replace nutrient-rich foods with cheaper, ultra-processed options high in sugar (Pancrazi, Rens, and Vukoti´c, 2022).
+
+In this paper I am measuring the relationship between income and sugar intake using the answers of people in the U.S. 20 years old or older to a survey between 2021 through 2023. I am using the WWEIA (What We Eat in America) 2021-2023 collected by the National Center for Health Statistics (NCHS) as part of the National Health and Nutrition Examination Survey. Recent years have seen a hike in prices and the cost of food is cited as the main obstacle to a healthy diet. My hypothesis is that if cost and high prices are what drives sugar intake, higher-income households, which can afford healthier alternatives, should consume less sugar. Using two non-parametric approaches, the Kruswall-Wallis test and Boostrapp 95% Confincence Intervals comparison I found that sugar consumption does not differ across income groups.
+
+Research Question
+If cost and high prices are what drives sugar intake, higher-income households, which can
+afford healthier alternatives, should consume less sugar.
+Hypothesis
+Does sugar consumption differ by income?
+
+
+Please add that
+The results in this paper complement with Drewnowski (2003) who found that higher income countries consumer higher amount of sugar, which we also see in our study as the average sugar consumption is around 93gm daily in our data when the recommended is 50gm daily, nonetheless we expand the analysis but looking at income differences inside the U.S.
+
+The results of this paper have a huge implication as a large part of the policies to reduce sugar consumption and obesity have been focused on taxing (Backholer, et al. 2016, Sharma, et al. 2014) nonetheless, this paper highlights that to reduce sugar consumption,policies must go beyond demographics, access to Healthy Foods (Walker, Keane, and Burke, 2010) as for instance sugar-sweetened beverages consumption varies by state (CDC, 2024), nutrition Education (USDA, 2016), and clear Labelling (Dumoitier, et. al., 2019)
+
+Moreover, To reduce sugar consumption,policies must go beyond demographics, access to Healthy Foods (Walker, Keane, and Burke, 2010) as for instance sugar-sweetened beverages consumption varies by state (CDC, 2024), nutrition Education (USDA, 2016), and clear Labelling (Dumoitier, et. al., 2019)
+
+
+
+
+
+
+
+
+
+
+
+
+
+The COVID-19 pandemic and subsequent geopolitical conflicts have profoundly reshaped daily life across the globe, including the ways in which people access and consume food. Emerging research shows that these shocks significantly altered dietary habits. For instance, Pandey, Mohan, Kumar, Gangadevi, and Kurien (2023) found that individuals in India increased their consumption of fruits, vegetables, and home-cooked meals. Similarly, the University (2023) reported that Americans spent more time preparing meals at home during the pandemic, a shift generally associated with healthier eating patterns.
+
+Despite these positive behavioral changes, the pandemic and ensuing geopolitical disruptions also magnified long-standing inequalities in access to nutritious foods. Healthy foods became increasingly expensive, with prices rising more sharply than those of ultra-processed and high-sugar alternatives (Lewis et al., 2023). Supply-chain instability—exacerbated by the decline in cereal exports from Ukraine following the Russian invasion—further strained the availability of affordable, nutrient-rich foods. As a result, many households, particularly those with limited financial resources, increasingly relied on cheaper, calorie-dense, and less nutritious options.
+
+The consequences of these trends are evident in recent data. In 2024, an estimated 14.5 million people in the United States (4.3%) could not afford a healthy diet (World Bank Group, 2024). Nearly half of Americans (46%) identify the high cost of healthy food as the primary barrier to improving their diet (Cleveland Clinic National Survey, 2023). Consistent with these perceptions, Pancrazi, Van Rens, and Vukotić (2022) show that Americans have been substituting costly, nutrient-rich foods with inexpensive, sugar-rich, ultra-processed products—a pattern that disproportionately affects low-income households. These trends collectively underscore a widening affordability gap in nutrition, raising concerns about how economic pressures shape dietary quality.
+
+Motivated by these developments, this paper examines the relationship between household income and sugar intake in the United States. Using data from respondents aged 20 and older in the 2021–2023 What We Eat in America (WWEIA) survey—collected by the National Center for Health Statistics as part of the National Health and Nutrition Examination Survey (NHANES)—the analysis investigates whether cost-driven dietary behaviors translate into measurable differences in sugar consumption across income groups. Given the commonly held view that rising food prices push consumers toward cheaper, sugar-dense foods, the guiding hypothesis is that higher-income households, which face fewer financial constraints and can better afford healthier alternatives, should consume less sugar.
+
+To test this hypothesis, two non-parametric methods are employed: the Kruskal–Wallis test and comparisons of 95% bootstrap confidence intervals. Contrary to expectations, the findings indicate that sugar consumption does not differ significantly across income groups. This result challenges the assumption that price-driven substitution alone explains sugar intake patterns and suggests that other behavioral or structural factors may play a substantial role.
+
+The “What We Eat in America” (WWEIA) dietary data, collected between August 2021 and August 2023, form part of the National Health and Nutrition Examination Survey (NHANES) conducted by the U.S. Centers for Disease Control and Prevention (CDC) in collaboration with the U.S. Department of Agriculture (USDA). This dataset provides nationally representative information on the types and quantities of foods and beverages consumed by individuals in the United States.(U.S. Department of Agriculture, Agricultural Research Service, 2024)
+
+Data were collected through telephone-administered 24-hour dietary recalls using the USDA’s 5-Step Automated Multiple-Pass Method (AMPM), a structured interview protocol designed to enhance accuracy and reduce underreporting. Each participant completed up to two dietary recalls, in which they reported all foods, beverages (including water), and supplements consumed from midnight to midnight on the previous day. (Williams, Terry, Akinbami, Ansai, & Ogden, 2025)
+
+Nutrient values were derived from the USDA Food and Nutrient Database for Dietary Studies (FNDDS), which provides standardized nutrient composition data for thousands of food items. The 2021–2023 WWEIA cycle was based on an updated survey design and modified questionnaires introduced after the COVID-19 pandemic to reflect changes in food consumption patterns and supply chains.
+
+The following dietary variables were included in the analysis: Individual ID, USDA 8-digit food code, Total Sugars (g)
+
+To generate individual-level daily consumption data, all foods reported under the USDA 8-digit codes were aggregated by summing nutrient quantities per individual. This approach provides the total daily nutrient intake per participant, allowing for direct comparisons across individuals and demographic groups. Aggregation by total intake—rather than mean or per-meal intake—was chosen to capture complete daily nutritional exposure, consistent with standard NHANES analytical practices.
+
+Demographic information was obtained from NHANES demographic files and included: Individual ID, Gender, Age, Race/Hispanic origin (including Non-Hispanic Asian), Education level (adults 20+), Marital status, Household size, and Family income-to-poverty ratio.
+
+We focus on the Family income-to-poverty ratio
+
+Following USDA recommendations, the analytic sample was restricted to adults aged 20 years and older to minimize bias from unequal age distributions across ethnic groups, as children’s food intake is inherently lower. Pregnant women were excluded because of their distinct nutritional requirements and dietary behaviors.
+
+To ensure national representativeness, NHANES provides dietary day one sample weights (WTDRD1), accounting for survey design, oversampling, and non response.
+After merging the dietary and demographic components, the final analytic sample consisted of 4,795 individuals, representing U.S. adults between August 2021 and August 2023.
+
+While the WWEIA-NHANES data provide a robust and nationally representative source for dietary assessment, several limitations should be acknowledged. First, the 24-hour dietary recall method relies on self-reported information, which is subject to recall bias and under reporting or over reporting, particularly for foods perceived as unhealthy. Second, each participant’s recall represents only one or two days of intake, which may not fully capture habitual dietary patterns or seasonal variations. Third, the use of aggregated nutrient totals does not account for meal timing or contextual factors, such as eating location or preparation method. Finally, while NHANES weighting adjusts for survey design and nonresponse, subgroup analyses—such as by ethnicity or income—may still be affected by smaller sample sizes and sampling variability.
+
+Despite these limitations, WWEIA-NHANES remains one of the most comprehensive and reliable datasets for examining dietary intake and its relationship to demographic and socioeconomic characteristics in the U.S. population.
+
+
+footnotes:
+The 24-hour dietary recall may be problematic, as there is on average a 21-day gap between the intake day
+and the day the family questionnaire was administered.
+6This study excluded people under 20 years old (25% of the population) and pregnant women (0.04%).
+External Validity:
+• Data from 2021–2023: unique context (lockdowns, high inflation).
+• U.S. adults (≥20): results may not generalize elsewhere.
+
+
+
+This study draws on dietary intake data from the What We Eat in America (WWEIA) component of the National Health and Nutrition Examination Survey (NHANES), collected between August 2021 and August 2023 by the U.S. Centers for Disease Control and Prevention (CDC) in collaboration with the U.S. Department of Agriculture (USDA). WWEIA provides nationally representative information on the foods and beverages consumed by individuals in the United States (U.S. Department of Agriculture, Agricultural Research Service, 2024). Dietary intake was assessed through telephone-administered 24-hour dietary recalls using the USDA’s 5-Step Automated Multiple-Pass Method (AMPM), a validated protocol designed to increase reporting accuracy and reduce underreporting (Williams, Terry, Akinbami, Ansai, \& Ogden, 2025). Participants completed up to two recalls, reporting all foods, beverages, and supplements consumed from midnight to midnight on the preceding day. Nutrient values were assigned using the Food and Nutrient Database for Dietary Studies (FNDDS), and the 2021–2023 cycle incorporated updated survey procedures introduced after the COVID-19 pandemic to reflect changes in dietary behaviors and food availability. The analytic dataset included Individual ID, USDA 8-digit food codes, and total sugars (g). Nutrient intake was aggregated to the individual level by summing total sugars across all reported foods per recall day, producing a measure of complete daily nutritional exposure consistent with standard NHANES practice. Demographic data were obtained from NHANES demographic files and included family income-to-poverty ratio, serving as the income variable used in this analysis. NHANES dietary day-one sample weights (WTDRD1) were applied to account for survey design, oversampling, and nonresponse. After merging the dietary and demographic components, the final analytic sample comprised 4,795 individuals, representing U.S. adults 20 years or older during August 2021–August 2023. Several limitations should be noted. The 24-hour recall method is subject to measurement error, including recall bias, selective misreporting of foods perceived as unhealthy, and day-to-day variability, and may not fully reflect habitual intake or seasonal differences. Nutrient totals do not capture contextual factors such as meal timing, food preparation, or eating location. A temporal mismatch also exists because the dietary recall typically precedes the family questionnaire by an average of 21 days. Furthermore, data collected during 2021–2023 reflect a unique post-pandemic context characterized by social disruptions and high inflation, which may affect external validity. Limiting the sample to U.S. adults aged 20 and older further reduces generalizability beyond this population. Nonetheless, the WWEIA-NHANES data remain one of the most comprehensive and reliable sources for studying dietary intake and its socioeconomic and demographic correlates in the United States.
+
+
+
+
+
+
+LINKS:
+
+https://www.sciencedirect.com/science/article/pii/S2212267212016437?casa_token=SWmX-zHjwhMAAAAA:VT-aMQoR8CjDz8BEqmkbS4W3ea7lDTmkXfrh7GdZt97aNF6AjLXh0BXOLcyK_CzdFvfKgBcwi_8
+
+https://www.cambridge.org/core/journals/public-health-nutrition/article/impact-of-a-tax-on-sugarsweetened-beverages-according-to-socioeconomic-position-a-systematic-review-of-the-evidence/587CFDC392441741771A93E7F652E222
+
+https://karger.com/cre/article-abstract/46/6/581/86143/Impact-of-National-Income-and-Inequality-on-Sugar?redirectedFrom=fulltext
+
+https://onlinelibrary.wiley.com/doi/abs/10.1002/hec.3070?casa_token=Sf7olRdAI5gAAAAA%3A-NVaYqMTxyd3ReFjna59bgK91WEUCRLy4BzkX1pSoQuwxzv-525wzyGLOxuDuUkGaL1_a0ITSL7tIA4
+
+https://www.sciencedirect.com/science/article/pii/S2212267212016437?casa_token=6saPVoYZMq4AAAAA:bD-xTpVgVzlGAuD7NgU_pZev7q8T6SUyPlbHjhSkg89b2hkwMXxQVeD5TTJIQwYhN5MHFdsUGzs
+
+https://www.cdc.gov/nutrition/php/data-research/added-sugars.html
+
+https://www.census.gov/library/publications/2025/demo/p60-286.html
+
+
+The policy implications are substantial. While much attention has focused on sugar taxation ({\color{red}{CITE}} Backholer et al., 2016; {\color{red}{CITE}} Sharma et al., 2014), these findings imply that reducing sugar consumption will require broader measures. Improving access to healthy foods ({\color{red}{CITE}} Walker, Keane, \& Burke, 2010), addressing state-level disparities in sugar-sweetened beverage consumption ({\color{red}{CITE}} CDC, 2024), strengthening nutrition education (USDA, 2016), and enhancing food labelling ({\color{red}{CITE}} Dumoitier et al., 2019) may be more effective in tackling persistently high sugar intake in the United States.
+
+
+https://www.sciencedirect.com/science/article/pii/S2212267212016437?casa_token=T9vcn5JoOW4AAAAA:AuYLZajy_33c-3sYBM255xUgoHzYzIHBW1nASVmFU4cCrfUepAYlmCMIg1nAyKwqupF5RNUPw20
+
+https://jn.nutrition.org/article/S0022-3166(22)15692-0/fulltext
+
+
+brownu_covid-19_25
+
+

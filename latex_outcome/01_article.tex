@@ -1,0 +1,123 @@
+\documentclass[12pt]{article}
+\usepackage{openwork}
+\usepackage[table]{xcolor}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage[style=chicago-authordate]{biblatex}
+\addbibresource{references.bib}
+
+\makeatletter
+\renewcommand{\thetable}{\arabic{table}}
+\makeatother
+
+\title{What Drives Sugar Intake? \\ Evidence Suggests It Is Not Income}
+\author{{\Large Ingri Quevedo}}
+\affil{Econometrics Project Class 6374 \\ George Washington University — M.S. Applied Economics \\ Fall 2025}
+\date{}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{firstpage} 
+
+% Abstract %%%%%%%%%%%%
+\vspace{1cm}
+\begin{abstract}
+This study examines the relationship between household income and dietary sugar intake among U.S. adults aged 20 and older, using data from the 2021–2023 \textit{What We Eat in America} (WWEIA) survey. Motivated by concerns that higher food prices may differentially constrain access to healthier foods, the analysis tests whether sugar consumption varies systematically across income groups. I apply two nonparametric approaches—the Kruskal–Wallis test and bootstrap-based 95 percent confidence interval comparisons—to assess differences in total sugar intake by household income. The results indicate no statistically significant variation in sugar consumption across income groups. These findings suggest that income-related financial constraints alone are unlikely to explain observed patterns of sugar intake among U.S. adults, pointing to the potential importance of non-income determinants of dietary behavior. \\
+
+\textbf{Keywords:} Dietary sugar intake, Household income, Non-parametric analysis
+\end{abstract}
+
+\clearpage
+
+% Introduction %%%%%%%%%%%%
+\setcounter{page}{1}
+\pagestyle{fancy}
+
+\section{Introduction}
+The COVID-19 pandemic and subsequent geopolitical shocks altered dietary patterns in the United States (\cite{brownu_covid-19_25}) and intensified long-standing inequalities in access to nutritious food. While some households shifted toward healthier, home-prepared meals (\cite{pandey_impact_2023}; \cite{beydoun_association_2008}), rising food prices and persistent supply-chain disruptions disproportionately burdened lower-income consumers. Over this period, healthy foods became increasingly more expensive relative to ultra-processed alternatives (\cite{lewis_healthy_2023}), encouraging substitution toward cheaper, sugar-dense products (\cite{pancrazi_how_2022}). By 2024, an estimated 14.5 million Americans could not afford a healthy diet (\cite{world_bank_group_food_2024}), and nearly half reported cost as the primary barrier to eating more healthy (\cite{clevelandsurv2025}).
+
+These developments have renewed policy concern about the nutritional consequences of income constraints, particularly with respect to sugar consumption, which is closely linked to obesity(\cite{cassady_disparities_2015}), diabetes (\cite{caro_designing_2017}), and cardiovascular disease(\cite{yang_added_2014}; \cite{pearson-stuttard_reducing_2017}). A common presumption in both policy discussions and the academic literature is that income gradients in diet quality operate largely through prices(\cite{thow_systematic_2014}): households with greater financial resources can more easily avoid calorie-dense, nutrient-poor foods, while poorer households substitute toward sugar-rich alternatives when healthy options become relatively more expensive(\cite{darmon_food_2014}; \cite{basu_effectiveness_2017}).
+
+This paper examines whether household income is systematically associated with sugar intake among U.S. adults. Using nationally representative data from the 2021–2023 What We Eat in America survey (NHANES) for individuals aged 20 and older, the analysis tests whether recent cost pressures translate into differences in sugar consumption across income groups.
+
+Contrary to prevailing assumptions, the results show no statistically significant income gradient in sugar intake. Using the Kruskal–Wallis test and 95 percent bootstrap confidence intervals, the analysis finds that average sugar consumption is remarkably similar across income categories. This finding challenges price-based explanations of sugar consumption and suggests that behavioral, cultural, or structural factors common across the income distribution may play an important role.
+
+\section{Data}
+This study uses dietary intake data from the What We Eat in America (WWEIA) component of the National Health and Nutrition Examination Survey (NHANES), collected between August 2021 and August 2023 by the CDC and USDA. WWEIA provides nationally representative information on foods and beverages consumed in the United States.(\cite{u.s._department_of_agriculture_agricultural_research_service_what_2024}) Dietary intake was assessed via telephone-administered 24-hour recalls using the USDA’s validated 5-Step Automated Multiple-Pass Method (AMPM) (\cite{williams_what_2025})\footnote{The 2021–2023 cycle incorporated modified questionnaires and procedures introduced after COVID-19 to capture changes in food supply chains and consumption patterns.}, with participants completing up to two recalls covering all foods, beverages, and supplements consumed in the previous day.\footnote{Nutrient values were assigned using the Food and Nutrient Database for Dietary Studies (FNDDS), and the 2021–2023 cycle incorporated post-pandemic updates to questionnaires and procedures to reflect changes in food supply chains and consumption patterns.} Total daily sugar intake (g) was calculated by aggregating nutrient quantities across all reported foods per individual using USDA 8-digit food codes.
+
+Dietary data were merged with NHANES demographic files using Individual ID, with socioeconomic status measured by the family income-to-poverty ratio. NHANES dietary day-one sample weights (WTDRD1) were applied, leading to a final analytic sample of 4,795 U.S. adults aged 20 years or older.\footnote{Pregnant women and individuals under age 20 (approximately 25\% of the population) were excluded due to differing nutritional requirements and intake levels.} Several limitations should be noted: 24-hour recalls are subject to recall bias, selective misreporting, and day-to-day variability; nutrient totals do not capture contextual factors such as meal timing or food preparation; and a mean 21-day gap existed between dietary recalls and the family questionnaire.\footnote{This temporal mismatch may introduce measurement noise if dietary behaviors changed during the interval.} Additionally, data from 2021–2023 reflect a unique post-pandemic, high-inflation context, and the adult-only sample limits generalizability. Despite these constraints, WWEIA-NHANES remains one of the most comprehensive and reliable sources for examining dietary intake and its socioeconomic correlates in the U.S.
+
+\subsection{Income to Poverty Ratio Category}
+
+Family income is measured using the family income–to–poverty ratio, a standardized indicator that captures household economic resources relative to household needs. This measure is calculated by dividing a family’s total annual income by the applicable federal poverty guideline for a household of that size. \footnote{In the WWEIA survey, the income-to-poverty ratio is coded on a scale from 0 to 5, with all households at or above five times the federal poverty line assigned a value of 5. This top-coding simplifies comparisons across income groups but necessarily obscures variation at the upper end of the income distribution.}
+
+Figure ~\ref{fig:incomecat} illustrates the distribution of individuals across these income categories in the sample used in this study. 10.6\% of individuals lived in households at or below 100\% of the poverty line. Approximately 29.6\% were between 100\% and 300\% of the poverty line—a range that roughly corresponds to median household income in the United States\footnote{U.S. Census Bureau estimates indicate that the real median household income in the United States was approximately \$83,730 in 2024, with an average household size of about 3.15 persons. Consistent with an income-to-poverty ratio of approximately 300\%.}. An additional 21.3\% fell between 300\% and 500\% of the poverty line, while 26.3\% lived in households at or above 500\% of the poverty line. 
+
+Individuals with missing income information were excluded from the analysis (551 individuals, representing 12.2\% of the total sample). After this exclusion, the final sample consisted of 4,244 individuals.
+
+\begin{figure}[H]
+    \centering
+    \caption{Share of People by Income to Poverty Ratio Category}
+    \includegraphics[width=0.5\linewidth]{income_cat_count.png}
+    \label{fig:incomecat}
+\end{figure}
+
+\subsection{Sugar Consumption}
+
+Figure ~\ref{fig:sugdist} presents the distribution of daily sugar intake (in grams) across the sample, constructed using representative survey weights. The distribution is strongly right-skewed: most individuals consume between 50 and 150 grams of sugar per day,\footnote{The World Health Organization recommends a maximum daily intake of 50 grams of free sugars. This benchmark implies that the majority of U.S. adults in the sample exceed the recommended limit.} while a small fraction report extremely high intakes, with values approaching 1,000 grams within a 24-hour period.
+
+\begin{figure}[H]
+    \centering
+    \caption{Distribution of Sugar Intake}
+    \includegraphics[width=0.5\linewidth]{sugar_dist.png}
+    \label{fig:sugdist}
+\end{figure}
+
+The substantial dispersion in the upper tail causes the empirical distribution to deviate markedly from normality, as illustrated by comparison with the dashed normal-density curve. Consistent with this visual evidence, the Shapiro–Wilk test rejects the null hypothesis of normality, even after applying a logarithmic transformation\footnote{The Shapiro-Wilk test was run on the residuals or a survey weights regression of the logarithm of sugar intake and a constant 1. which a p-value below 2.2e-16 we reject the null-hypothesis of normality.}. In light of these distributional properties, the analysis relies on nonparametric methods, which are better suited to accommodate non-Gaussian outcomes while preserving the remaining identifying assumptions.
+
+
+\section{Results}
+
+\subsection{Kruskal–Wallis Test}
+
+The survey-weighted Kruskal–Wallis test is used to assess differences in sugar consumption across income-to-poverty categories. The test evaluates the null hypothesis that the median level of sugar intake is equal across groups by comparing the distributions of a continuous outcome measured on independent samples. This nonparametric procedure does not require distributional normality, provided that the group distributions are similarly shaped.
+
+As shown in Figure ~\ref{fig:distsuginc}, the overall distributional shape of sugar consumption is comparable across income groups. The lowest income category exhibits three high outliers, with reported daily sugar intake exceeding 600 grams; however, these observations do not materially alter the overall distribution. Median sugar consumption varies modestly across income categories, with values clustered around 80 grams per day and only small differences between groups.
+
+\begin{figure}[H]
+    \centering
+    \caption{Distribution Sugar Intake by by Income to Poverty Ratio Category}
+    \includegraphics[width=0.5\linewidth]{EDA_violing_sugar_incomegm.png}
+    \label{fig:distsuginc}
+\end{figure}
+
+The Kruskal–Wallis test yields a p-value of 0.3323, indicating that the null hypothesis of equal distributions across income-to-poverty categories cannot be rejected. This result suggests that, within sampling variability, sugar consumption is not systematically associated with income group. Overall, the data are consistent with the hypothesis of no meaningful difference in sugar intake across income categories in the population.
+
+\subsection{Boostraped Means}
+
+The second analysis compares mean sugar intake across income-to-poverty categories using nonparametric bootstrap methods. Specifically, 95 percent confidence intervals for the mean are constructed from 10,000 bootstrap resamples that account for the complex survey design. This approach is robust to non-normality, truncation, and heteroskedasticity, and thus provides a complementary assessment of differences in average consumption.
+
+As shown in Figure ~\ref{fig:bootsmean}, mean daily sugar intake across income groups is close to 100 grams, with only modest variation across categories. The bootstrap confidence intervals overlap across all groups, indicating no statistically significant differences in mean sugar consumption by income category.
+
+These findings reinforce the results of the Kruskal–Wallis test, which focused on differences in medians and is less sensitive to outliers but potentially less efficient. By contrast, the bootstrap analysis directly evaluates differences in mean sugar intake, providing additional evidence that average sugar consumption does not vary systematically across income-to-poverty categories. 
+
+\begin{figure}[H]
+    \centering
+    \caption{Bootstrap Mean Sugar Intake by by Income to Poverty Ratio Category}
+    \includegraphics[width=0.5\linewidth]{Result_Bootsmean_sugar_income.png}
+    \label{fig:bootsmean}
+\end{figure}
+
+\section{Conclusions}
+Using data from WWEIA 2021–2023 (NHANES, NCHS) for U.S. adults aged 20 years and older, this study documents that average added sugar consumption is strikingly similar across income categories. This result is robust to two nonparametric approaches: the Kruskal–Wallis test and the construction of 95 percent bootstrap confidence intervals. Together, these findings suggest that income gradients in sugar intake are limited in magnitude during the study period.
+
+The policy implications are notable. While much of the policy debate has focused on sugar-sweetened beverage taxes and related fiscal instruments (\cite{backholer_impact_2016}; \cite{sharma_effects_2014}), the limited income gradient in sugar consumption suggests that income-targeted policies alone may have modest effects on aggregate intake. Broader interventions—such as improving access to healthy foods (\cite{walker_disparities_2010}), addressing geographic variation in sugar-sweetened beverage consumption (\cite{cdc_get_2024}), strengthening nutrition education (\cite{toomer_nutrition_2016}; \cite{silva_nutrition_2023}), and enhancing food labeling (\cite{dumoitier_review_2019})—may therefore be more effective.
+
+Future research should examine whether the observed uniformity in sugar intake reflects omitted interactions with geography, demographic characteristics, state-level tax regimes, food accessibility, and nutrition education. Leveraging variation in local food environments and sugar taxation across states may help identify the mechanisms through which policy interventions influence dietary behavior.
+
+% References %%%%%%%%%%%%
+\section{References}
+\printbibliography
+
+\end{document}
